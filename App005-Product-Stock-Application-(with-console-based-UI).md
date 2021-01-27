@@ -7,7 +7,7 @@ This application uses the **StockManager** and **Product** classes from App04 an
 
 The **InputReader** class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
-![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/appo5-classes.jpg)
+![Class Diagram](file:///C:/Repository/BlueJ-PartA/app05-stock/App005%20.jpg)
 
 ## Requirements
 ### Feature Stage 1 - User Output   
@@ -44,7 +44,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 *The student must replace this UML diagram with their own class diagram!*
 
-![UML: Class Diagram](file:///C:/Repository/BlueJ-PartA/app05-stock/App005%20.jpg)   
+![UML: Class Diagram]file:///C:/Repository/BlueJ-PartA/app05-stock/App005%20.jpg   
 ## Testing
 
 ### Black Box Testing (10 marks)
