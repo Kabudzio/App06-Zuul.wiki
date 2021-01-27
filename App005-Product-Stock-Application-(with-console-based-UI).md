@@ -97,7 +97,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 * 	
 * 18	Re Stock	ReStock	Adds 5 to all products below quantity of 5	Adds 5 to all products below quantity of 5  
 
-file:///C:/Repository/BlueJ-PartA/app05-stock/Terminal%20Testing%20Proof
+https://github.com/BNU-Comp-Jakub/BlueJ-PartA/blob/master/app05-stock/Terminal%20Testing%20Proof
 
 ## Evaluation (10  Marks)
 *Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon*
