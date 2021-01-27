@@ -29,9 +29,9 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
 ## Testing
-Student student1 = new Student("Jakub", "15076");
-Course course1 = new Course("computing", "g4100");
-Module module1 = new Module("programing", "co452", 50);
+Student student1 = new Student("Jakub", "15076");.
+Course course1 = new Course("computing", "g4100");.
+Module module1 = new Module("programing", "co452", 50);.
 Module module2 = new Module("Web", "co453", 60);
 Module module3 = new Module("AI", "co454", 50);
 Module module4 = new Module("database", "co455", 50);
