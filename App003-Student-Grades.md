@@ -29,21 +29,39 @@ Marks are always whole numbers and they can be converted into grades using the f
 ## Design
 ![Class Diagram](https://github.com/BNU-CO452/BlueJ-Apps/blob/master/images/App03-classes.jpg)
 ## Testing
-1.Student student1 = new Student("Jakub", "15076");
-2.Course course1 = new Course("computing", "g4100");
-3.Module module1 = new Module("programing", "co452", 50);
-4.Module module2 = new Module("Web", "co453", 60);
-5.Module module3 = new Module("AI", "co454", 50);
-6.Module module4 = new Module("database", "co455", 50);
-7.course1.addamodule(module1);
+Student student1 = new Student("Jakub", "15076");
+
+Course course1 = new Course("computing", "g4100");
+
+Module module1 = new Module("programing", "co452", 50);
+
+Module module2 = new Module("Web", "co453", 60);
+
+Module module3 = new Module("AI", "co454", 50);
+
+Module module4 = new Module("database", "co455", 50);
+
+course1.addamodule(module1);
+
 course1.addamodule2(module2);
+
 course1.addamodule3(module3);
+
 course1.addamodule4(module4);
+
 course1.calculatefinalmark();
+
 C
+
 course1.print();
+
 Course Name:computing Course Code:g4100
+
 Name of the moudle: programing Code of the moudleco452 Mark:50
+
 Name of the moudle: Web Code of the moudleco453 Mark:60
+
 Name of the moudle: AI Code of the moudleco454 Mark:50
+
 Name of the moudle: database Code of the moudleco455 Mark:50
+
